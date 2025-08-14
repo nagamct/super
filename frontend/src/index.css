@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+body { @apply text-gray-800; }
+.card { @apply bg-white rounded-2xl shadow p-6; }
+.btn  { @apply px-4 py-2 rounded-xl shadow hover:shadow-md transition; }
+.btn-primary { @apply bg-indigo-600 text-white; }
+.input { @apply border rounded-xl px-3 py-2 w-full focus:outline-none focus:ring-2 focus:ring-indigo-400; }
+.label { @apply text-sm font-medium text-gray-600; }
+.row   { @apply grid grid-cols-12 gap-3 items-center; }
+
+/* Print preview styles */
+@media print {
+  .no-print { display: none !important; }
+  .print-a4 { width: 210mm; margin: 0 auto; }
+  body { background: white; }
+}
